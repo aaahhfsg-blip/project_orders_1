@@ -1,0 +1,4 @@
+// vercel.json للـ Frontend
+// تم الإعداد تلقائياً — Vercel يكتشف React/Vite تلقائياً
+// لا يحتاج ملف vercel.json منفصل للـ frontend عادةً
+// لكن نضيف هذا الملف لضمان عمل React Router بشكل صحيح
